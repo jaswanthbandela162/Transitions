@@ -1,0 +1,235 @@
+.container {
+            /* border: 2px solid black; */
+            width: 1350px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+}
+
+.child {
+            height: 400px;
+            width: 300px;
+            /* border: 2px solid red; */
+            flex-shrink: 0;
+            overflow: hidden;
+            position: relative;
+}
+
+.child img {
+            width: 100%;
+            height: 100%;  
+            object-fit: cover; 
+            transition: opacity 0.5s ease;
+}
+
+.child-1 {
+            background-image: url("https://media.telanganatoday.com/wp-content/uploads/2025/06/Kannappa-1.jpg");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-1:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-1 > h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.child-1:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
+.child-2 {
+            background-image: url("https://preview.redd.it/kalki-in-all-veraions-v0-8jpkyfleh49d1.jpeg?width=640&crop=smart&auto=webp&s=80e4cece72c31efa9fa4dadbb3d3050606c8d27b");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-2:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-2 > h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-2:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
+.child-3 {
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ8liosYPhKGoWvLoiQbFr40EmGT1LjIzwOg&s");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-3:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-3 > h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-3:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
+.child-4 {
+            background-image: url("https://m.media-amazon.com/images/M/MV5BMjA2ODRkMGUtNzUxNC00MmM5LTk3YjQtNTkxNTFlNzFiMjNiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-4:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-4> h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-4:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
+
+.child-5 {
+            background-image: url("https://m.media-amazon.com/images/M/MV5BNGE3MmVlYmItZjA5Ny00YzNhLTg0ZGMtNWZhMmUwNjljN2IwXkEyXkFqcGc@._V1_.jpg");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-5:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-5> h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-5:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
+
+.child-6 {
+            background-image: url("https://pbs.twimg.com/media/FrP6-X_aQAAPeLc.jpg");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-6:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-6> h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-6:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
+.child-7 {
+            background-image: url("https://www.hollywoodreporter.com/wp-content/uploads/2015/07/shivudu_first_look.jpg?w=2000&h=1126&crop=1");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-7:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-7> h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-7:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
+.child-8 {
+            background-image: url("https://i.pinimg.com/736x/5a/a4/84/5aa48452e3c9ed4f644d452c58b0bfac.jpg");
+            background-size: cover;     
+            background-position: center; 
+        }
+.child-8:hover img {
+    opacity: 0;  
+    transform: scale(0.5); 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-8> h4 {
+    opacity: 0;
+    position: absolute;
+    bottom: 20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px black; 
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.child-8:hover > h4 {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-10px); 
+}
